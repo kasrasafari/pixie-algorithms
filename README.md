@@ -56,8 +56,4 @@ This repository is an independent implementation for educational and research pu
 
 ## Language
 
-Python 3
-
-## Author
-
-Independent academic and research implementation.
+Python
