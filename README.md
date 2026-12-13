@@ -24,26 +24,6 @@ An enhanced random walk algorithm that incorporates the main ideas of the Pixie 
 
 An extension of the Pixie Random Walk algorithm that performs multiple random walks to generate recommendations.
 
-## Repository Structure
-
-pixie-algorithms/
-│
-├── basic-random-walk/
-│   ├── basic_random_walk.py
-│   └── README.md
-│
-├── pixie-random-walk/
-│   ├── pixie_random_walk.py
-│   └── README.md
-│
-├── pixie-random-walk-multiple/
-│   ├── pixie_random_walk_multiple.py
-│   └── README.md
-│
-└── README.md Data format:
-           
-                 
-
 ## Reference
 
 **Original Research Paper:**
