@@ -26,7 +26,6 @@ An extension of the Pixie Random Walk algorithm that performs multiple random wa
 
 ## Repository Structure
 
-```text
 pixie-algorithms/
 │
 ├── basic-random-walk/
